@@ -2,7 +2,7 @@
   "name": "awara",
   "version": "1.0.0",
   "private": true,
-  "license": "AGPL-3.0-only",
+  "license": "MIT",
   "description": "A pixel-art d20 SRD tabletop game played with Claude agents as the narrator and party members.",
   "type": "module",
   "engines": {
