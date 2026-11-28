@@ -94,3 +94,8 @@ To add an opening, add one entry to `SCENARIOS` in `src/scenarios.ts`.
 - Speech: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0.
 - Board renderer: [PixiJS](https://pixijs.com/) 8, MIT.
   The dither looks follow the ordered-dither style of [shirokujaku](https://github.com/bettersandeep/shirokujaku).
+
+## License
+
+[AGPL-3.0-only](LICENSE).
+The third-party assets and rules listed in Credits keep their own licenses.
