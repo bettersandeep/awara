@@ -97,5 +97,5 @@ To add an opening, add one entry to `SCENARIOS` in `src/scenarios.ts`.
 
 ## License
 
-[AGPL-3.0-only](LICENSE).
+[MIT](LICENSE).
 The third-party assets and rules listed in Credits keep their own licenses.
